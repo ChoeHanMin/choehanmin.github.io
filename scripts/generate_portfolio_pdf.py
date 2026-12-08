@@ -483,7 +483,8 @@ PROJECTS = [
      "개인 인디 게임 스튜디오 'Soodal Games (Choi Hanmin)' 운영, Google Play Store 및 Steam 출시",
      ["미니법정(Mini Court): 한국 법정을 소재로 한 픽셀아트 시뮬레이션 게임. Canvas 2D와 Web Audio API를 활용해 단일 HTML 파일로 제작 후 PWA/TWA 형태로 패키징하여 Google Play와 Steam에 동시 출시",
       "Stealth Ops, 자리 사냥(Seat Hunter), Time Heist 24, 미로 탈출(Maze Escape), Color Debt, Stress Smash: 스텔스·예측·전략·퍼즐 등 서로 다른 장르로 추가 개발해 Google Play에 함께 출시한 모바일 게임 6종",
-      "기획·개발·아트·사운드부터 웹 게임의 모바일 패키징, 스토어 등록, 마케팅까지 게임당 전 과정을 단독으로 수행"]),
+      "기획·개발·아트·사운드부터 웹 게임의 모바일 패키징, 스토어 등록, 마케팅까지 게임당 전 과정을 단독으로 수행",
+      "정보통신업으로 사업자등록증(256-28-01950) 발급, 1인 개발 스튜디오를 정식 사업자로 전환해 운영"]),
 ]
 
 AWARDS = [
