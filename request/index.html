@@ -2042,7 +2042,7 @@
     </div>
     <div class="form-group">
       <label class="form-label">관리자 이메일</label>
-      <input class="form-input" id="adminEmailInput" type="email" placeholder="관리자 이메일" value="rokafhanmin@gmail.com">
+      <input class="form-input" id="adminEmailInput" type="email" placeholder="관리자 이메일" value="soodalgames.official@gmail.com">
     </div>
     <div class="form-group">
       <label class="form-label">관리자 비밀번호</label>
@@ -2160,7 +2160,7 @@
     appId: "1:846552471829:web:49dc2c3613a1ba4b73311c"
   };
   const ADMIN_PASSWORD = "hanmin-admin-2026";
-  const ADMIN_EMAIL = "rokafhanmin@gmail.com"; // Firebase Authentication에 등록한 관리자 이메일
+  const ADMIN_EMAIL = "soodalgames.official@gmail.com"; // Firebase Authentication에 등록한 관리자 이메일
   const FCM_VAPID_KEY = "YOUR_VAPID_KEY";
   // ▲▲▲ 여기까지 ▲▲▲
 
@@ -2771,7 +2771,7 @@
     document.getElementById('adminDashboardOverlay').classList.add('show');
     loadAdminDashboard();
     sendEmail({
-      to_email: "rokafhanmin@gmail.com",
+      to_email: "soodalgames.official@gmail.com",
       title: "관리자 대시보드 로그인 알림",
       message: "관리자 대시보드에 로그인했습니다. (" + new Date().toLocaleString('ko-KR') + ")"
     }).catch(err => console.warn("관리자 로그인 알림 실패(무시됨):", err));
@@ -4220,7 +4220,7 @@
     });
 
     sendEmail({
-      to_email: "rokafhanmin@gmail.com",
+      to_email: "soodalgames.official@gmail.com",
       reply_to: signupOtpEmail,
       category: "회원가입",
       title: "새로운 회원가입",
@@ -4799,7 +4799,7 @@
     }
     const email = getCurrentMemberEmail() || '익명';
     sendEmail({
-      to_email: "rokafhanmin@gmail.com",
+      to_email: "soodalgames.official@gmail.com",
       title: "버그 신고",
       message: "보낸 사람: " + email + "\n\n" + text
     }).catch(err => console.warn("버그 신고 전송 실패:", err));
@@ -5131,7 +5131,7 @@
 
     try{
       await sendEmail({
-        to_email: "rokafhanmin@gmail.com",
+        to_email: "soodalgames.official@gmail.com",
         reply_to: email,
         category: "약속 신청 - " + type,
         title: type + " 신청",
@@ -5215,7 +5215,7 @@
 
     try{
       await sendEmail({
-        to_email: "rokafhanmin@gmail.com",
+        to_email: "soodalgames.official@gmail.com",
         reply_to: email,
         category: selectedTag,
         title: (selectedPriority === '급함' ? "🔴[급함] " : "") + title,
