@@ -138,8 +138,10 @@ confirmation first.
 
 ## Related accounts
 
-- Google Search Console owner for `choehanmin.github.io` /
-  `https://www.choihanmin.com/` is `rokafhanmin@gmail.com` — this is a
+- Public contact address for Soodal Games (game inquiries, bug reports,
+  privacy policies, admin notifications) is `soodalgames.official@gmail.com`.
+  The user no longer uses their former Google account for contact; use this
+  address everywhere a contact or owner email is shown. It is a
   different Google account from the user's primary email
   (`1228hanmin@gmail.com`, see userEmail context). Relevant when dealing
   with Google Play Console / Search Console site-ownership verification
